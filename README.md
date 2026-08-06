@@ -66,7 +66,7 @@ Documentation is available inside the `/docs/` folder.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone git@github.com:MrAalu/LibraryManagementSystem_MERN.git
+git clone git@github.com:Preksha6/Library-Management.git
 cd LibraryManagementSystem_MERN
 ```
 
