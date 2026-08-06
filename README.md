@@ -53,11 +53,7 @@ A full-stack **Library Management System** built using the MERN stack (**MongoDB
 
 ---
 
-## 🎬 Demo
 
-![Demo](https://mraalu.pythonanywhere.com/media/project/LMS.gif)
-
----
 
 ## 📚 Documentation
 
